@@ -1,0 +1,26 @@
+{
+  "naive_bayes": {
+    "accuracy": 0.878,
+    "precision": 0.8747,
+    "recall": 0.8711,
+    "f1": 0.8729,
+    "confusion_matrix": {
+      "tp": 419,
+      "tn": 459,
+      "fp": 60,
+      "fn": 62
+    }
+  },
+  "logistic_regression": {
+    "accuracy": 0.873,
+    "precision": 0.8766,
+    "recall": 0.8565,
+    "f1": 0.8665,
+    "confusion_matrix": {
+      "tp": 412,
+      "tn": 461,
+      "fp": 58,
+      "fn": 69
+    }
+  }
+}

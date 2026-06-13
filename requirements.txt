@@ -1,0 +1,8 @@
+# Baseline (from-scratch NumPy models) — only these two are required:
+numpy>=1.24
+pandas>=2.0
+
+# Optional deep-learning track (transformer/train_distilbert.py):
+# torch>=2.0
+# transformers>=4.40
+# datasets>=2.18
